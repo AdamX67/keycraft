@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">KeyCraft</string>
+    <string name="ime_service_name">KeyCraft Keyboard</string>
+    <string name="ime_subtype_en_us">English (US)</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_playground">Test</string>
+    <string name="nav_setup">Setup</string>
+
+    <!-- Studio & Theme Customizer -->
+    <string name="studio_title">KeyCraft Studio</string>
+    <string name="studio_subtitle">Customize your live system keyboard</string>
+    <string name="section_themes">Theme Presets</string>
+    <string name="section_backdrop">Backdrop &amp; Colors</string>
+    <string name="section_typography">Keycap Font</string>
+    <string name="section_geometry">Key Shape &amp; Feel</string>
+    <string name="section_behavior">Haptics, Sound &amp; Typing</string>
+
+    <string name="label_corner_radius">Key Corner Radius</string>
+    <string name="label_key_opacity">Keycap Opacity</string>
+    <string name="label_key_height">Row Height</string>
+    <string name="label_number_row">Show Number Row</string>
+    <string name="label_key_borders">Glowing Key Borders</string>
+    <string name="label_key_shadow">3D Tactile Key Shadow</string>
+    <string name="label_haptics">Haptic Key Feedback</string>
+    <string name="label_sound">Key Click Sound</string>
+    <string name="label_popup">Key Press Pop-up</string>
+    <string name="label_autocaps">Auto-Capitalization</string>
+    <string name="label_double_space">Double-Space Period</string>
+
+    <string name="action_pick_photo">Custom Photo Backdrop</string>
+    <string name="action_clear_photo">Use Theme Backdrop</string>
+    <string name="action_import_gif">Import Custom GIF</string>
+    <string name="action_reset_theme">Reset Preset</string>
+
+    <!-- Playground / Sandbox -->
+    <string name="playground_title">Live Playground</string>
+    <string name="playground_subtitle">Try emojis, animated GIFs &amp; voice typing right here</string>
+    <string name="playground_input_hint">Type here, dictate with voice, or send a GIF…</string>
+    <string name="playground_send">Send</string>
+    <string name="playground_clear">Clear</string>
+    <string name="playground_use_preview_kb">Built-in KeyCraft Deck</string>
+    <string name="playground_use_system_kb">Use System IME</string>
+
+    <!-- Setup & Activation -->
+    <string name="setup_title">System Keyboard Setup</string>
+    <string name="setup_subtitle">Activate KeyCraft across all your Android apps</string>
+    <string name="setup_step_enable_title">1. Enable KeyCraft in Android Settings</string>
+    <string name="setup_step_enable_desc">Turn on KeyCraft Keyboard in your device’s On-Screen Keyboard settings.</string>
+    <string name="setup_step_enable_btn">Open Keyboard Settings</string>
+    <string name="setup_step_select_title">2. Switch Active Keyboard</string>
+    <string name="setup_step_select_desc">Choose KeyCraft Keyboard from the input method picker.</string>
+    <string name="setup_step_select_btn">Choose KeyCraft</string>
+    <string name="setup_step_mic_title">3. Allow Voice Typing Microphone</string>
+    <string name="setup_step_mic_desc">Grant microphone access so the keyboard voice button dictates live.</string>
+    <string name="setup_step_mic_btn">Grant Microphone</string>
+    <string name="status_ready">Active</string>
+    <string name="status_enabled">Enabled</string>
+    <string name="status_pending">Action Needed</string>
+
+    <!-- Keyboard Panels & Content Descriptions -->
+    <string name="cd_shift">Shift</string>
+    <string name="cd_backspace">Backspace</string>
+    <string name="cd_enter">Enter</string>
+    <string name="cd_emoji">Emoji panel</string>
+    <string name="cd_gif">GIF panel</string>
+    <string name="cd_voice">Voice typing</string>
+    <string name="cd_globe">Switch keyboard</string>
+    <string name="cd_settings">Open KeyCraft Studio</string>
+    <string name="cd_keyboard">Back to letters</string>
+    <string name="voice_listening">Listening… speak now</string>
+    <string name="voice_ready">Tap mic to dictate</string>
+    <string name="voice_perm_needed">Allow Microphone in KeyCraft Setup to use voice typing</string>
+    <string name="gif_sent_toast">GIF sent!</string>
+    <string name="gif_unsupported_toast">This text field doesn\'t accept GIFs — try the Playground or a messaging app!</string>
+</resources>

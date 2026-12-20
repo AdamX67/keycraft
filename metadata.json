@@ -1,0 +1,6 @@
+{
+  "name": "KeyCraft",
+  "description": "Custom Android keyboard designer and system IME with live themes, fonts, emojis, animated GIFs, and voice typing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
